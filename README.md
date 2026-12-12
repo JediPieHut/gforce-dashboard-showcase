@@ -1,26 +1,29 @@
-# Gforce Staff Dashboard
+# Flight desk for a paragliding office
 
-![Gforce Staff Dashboard with sample pilot statuses and countdowns.](assets/cover.jpg)
+When a pilot leaves the office, the person at the desk needs to know who is out and when to expect a check-in. I built a dashboard for a paragliding company so staff could see that at a glance and record the landing in the same place. This was my first AI-assisted project for a company. The team still uses the original dashboard as of December 2026.
 
-I built this dashboard for the office side of a paragliding flight log. When a pilot left the office, staff needed a quick way to see who was out, how long they’d been away and who had reported landing.
+[Try the flight desk](https://brookewhatnall.github.io/gforce-dashboard-showcase/) · [Read the case study](https://brookewhatnall.github.io/gforce-dashboard-showcase/case-study.html)
 
-## A look around the dashboard
+[![Two pilots are out and one is in the office. The sample clock starts paused.](assets/01-office.png)](https://brookewhatnall.github.io/gforce-dashboard-showcase/)
 
-1. **Mark a pilot out.** Use **Left Office** to start a countdown and keep the pilot’s booking reference alongside it.
-2. **Check who’s due back.** Active timers are visible together. As a timer runs low, the countdown changes colour. An expired timer brings up an alert.
-3. **Record a landing.** When a pilot reports back, staff can use **Landed** to clear the active timer.
-4. **Review the log.** The **Flights** tab groups flight records by date with CSV export for one pilot or the full list.
+## Try a missed check-in
 
-### Office view
+Select **+5 minutes**. Pilot 01 is now overdue. Mark the pilot as landed, open **Flight log** and export the records for that pilot. The clock tells you how long it has been since departure. It cannot tell you where a pilot is.
 
-![Office view with three fictional pilots, two active countdowns and a booking reference on each active card.](assets/office.png)
+The interactive version is a reconstruction with fictional records and a simulated clock. It has no connection to the company’s systems. [See the overdue state](assets/02-overdue.png), [flight log](assets/03-flight-log.png) or [phone layout](assets/04-mobile-office.png).
 
-### Flight log
+## The delivered dashboard
 
-![Flight log with two fictional flight records and CSV export buttons.](assets/flights.png)
+The original HTML, CSS and JavaScript interface read records from a REST API. WebSocket events told the browser when the office view needed an update. These screenshots show the original interface rendered locally with fictional records.
 
-## How it was built
+[Original office view](assets/office.png) · [Original flight log](assets/flights.png)
 
-The browser interface used HTML, CSS and JavaScript. It read flight records over a REST API and refreshed the office view when a WebSocket event arrived.
+## Run the reconstruction
 
-This is an archived project. The screenshots come from the original dashboard rendered locally with fictional pilots, bookings and flights.
+Open `index.html` in a browser. No installation or build is needed. To preview it over HTTP, run this from this folder, then open <http://127.0.0.1:8765>:
+
+```sh
+python3 -m http.server 8765 --bind 127.0.0.1
+```
+
+Choose **Reset shift** or reload the page to return to the sample records.

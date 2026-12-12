@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try a fictional shift at a paragliding flight desk.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="flight-desk.js"></script>
+  <title>Flight desk | Demo</title>
+</head>
+<body>
+  <a class="skip" href="#workspace">Skip to flight desk</a>
+  <header class="masthead">
+    <div class="shell mast-inner">
+      <div class="wordmark"><img src="assets/mark.svg" alt="" width="32" height="32"><span>Flight desk</span><span class="brand-rule"></span><span class="brand-section">Demo</span></div>
+      <span class="demo-tag">Fictional data</span>
+    </div>
+  </header>
+  <main class="shell" id="workspace">
+    <section class="intro" aria-labelledby="page-title">
+      <div><p class="eyebrow">PARAGLIDING / STAFF DASHBOARD</p><h1 id="page-title">Flight desk</h1><p class="lead">See who has left the office, when they are due to check in, and who has reported a landing.</p></div>
+      <div class="clock-panel">
+        <p class="eyebrow">DEMO CLOCK <span id="clock-mode">PAUSED</span></p>
+        <p class="clock-line"><time id="clock">14:00:00</time> <span>UTC</span></p>
+        <div class="clock-actions"><button id="play" type="button">Run clock</button><button id="advance" type="button">+5 minutes</button></div>
+      </div>
+    </section>
+    <aside class="guide"><strong>Try a shift</strong><span>Skip five minutes, mark Pilot 01 as landed, then export the flight log.</span></aside>
+    <nav class="viewbar" aria-label="Flight desk views">
+      <button id="office" type="button" aria-pressed="true" aria-controls="office-view">Office</button>
+      <button id="flights" type="button" aria-pressed="false" aria-controls="flights-view">Flight log</button>
+      <button id="reset" type="button">Reset shift</button>
+    </nav>
+    <p id="message" class="sr-only" role="status" aria-atomic="true"></p>
+    <p id="expiry-alert" class="sr-only" role="alert" aria-atomic="true"></p>
+    <section id="office-view" aria-labelledby="office-title">
+      <div class="section-head"><div><h2 id="office-title">Pilot status</h2><p id="office-count" class="muted"></p></div><span class="eyebrow">30 MIN DEMO CHECK-IN</span></div>
+      <p class="overdue-banner" id="overdue-banner" hidden></p>
+      <div id="pilots" class="pilot-list"></div>
+      <p class="fineprint">The countdown estimates the next check-in. It does not show a pilot’s location.</p>
+    </section>
+    <section id="flights-view" aria-labelledby="flights-title" hidden>
+      <div class="section-head"><div><h2 id="flights-title">Reported landings</h2><p id="log-count" class="muted"></p></div></div>
+      <div class="log-tools">
+        <label for="pilot-filter">Pilot<select id="pilot-filter"><option value="all">All pilots</option></select></label>
+        <div class="exports"><button id="export-filter" type="button" disabled>Export selected pilot</button><button id="export-all" type="button" class="primary">Export all CSV</button></div>
+      </div>
+      <div id="log"></div>
+      <p class="fineprint">Dates and times are shown in UTC. Downloads contain fictional flight records only.</p>
+    </section>
+    <noscript><p>Enable JavaScript to try the flight desk.</p></noscript>
+    <footer><span>Fictional records. This demo does not connect to the office system.</span><a href="case-study.html">Read the case study <span aria-hidden="true">↗</span></a></footer>
+  </main>
+</body>
+</html>

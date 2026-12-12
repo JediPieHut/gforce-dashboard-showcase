@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A case study about a staff dashboard for a paragliding office.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <title>Flight desk | Case study</title>
+</head>
+<body>
+  <header class="masthead"><div class="shell mast-inner">
+    <div class="wordmark"><img src="assets/mark.svg" alt="" width="32" height="32"><span>Flight desk</span><span class="brand-rule"></span><span class="brand-section">Case study</span></div>
+    <a href="index.html">Open the demo</a>
+  </div></header>
+  <main class="shell case-main">
+    <article class="case-article">
+      <p class="eyebrow">CASE STUDY / STAFF DASHBOARD</p>
+      <h1>Who is still out?</h1>
+      <p class="lead">This was my first AI-assisted project for a company. I built a web dashboard for a paragliding office. As of December 2026, staff still use the original dashboard.</p>
+      <h2>One view for the office</h2>
+      <p>When a pilot left, the person at the desk needed the booking reference and the next check-in time together. The office view put that information beside each pilot. When a pilot reported a landing, staff could clear the timer and find the flight again in the log.</p>
+      <figure class="case-figure">
+        <img src="assets/01-office.png" alt="The demo office view, with two pilots out and one in the office." loading="lazy">
+        <figcaption>The reconstructed office view at the start of the demo shift.</figcaption>
+      </figure>
+      <h2>From countdown to flight log</h2>
+      <p>A countdown can tell staff when a check-in is due. It cannot tell them where the pilot is. In the demo, the timer changes to an overdue message at zero and stays there until someone records a landing.</p>
+      <ol>
+        <li>Skip five minutes to make Pilot 01’s check-in overdue.</li>
+        <li>Mark Pilot 01 as landed and open the flight log.</li>
+        <li>Export all flights, or select Pilot 01 and export just that pilot’s records.</li>
+      </ol>
+      <figure class="case-figure">
+        <img src="assets/02-overdue.png" alt="The demo office view highlights Pilot 01’s overdue check-in." loading="lazy">
+        <figcaption>After a five-minute jump, the desk shows the missed check-in in words as well as colour.</figcaption>
+      </figure>
+      <figure class="case-figure">
+        <img src="assets/03-flight-log.png" alt="The flight log groups fictional landings by date and offers CSV export." loading="lazy">
+        <figcaption>The new landing appears under its date alongside the sample records.</figcaption>
+      </figure>
+      <h2>What runs here</h2>
+      <p>The original browser dashboard read flight records from a REST API and refreshed the office view when a WebSocket event arrived. This reconstruction runs in one browser with a demo clock and fictional data. Reset or reload to start the sample shift again.</p>
+      <a href="index.html">Try the flight desk</a>
+    </article>
+    <footer><span>Fictional records. This demo does not connect to the office system.</span></footer>
+  </main>
+</body>
+</html>
