@@ -18,30 +18,30 @@
     <article class="case-article">
       <p class="eyebrow">CASE STUDY / STAFF DASHBOARD</p>
       <h1>Who is still out?</h1>
-      <p class="lead">This was my first AI-assisted project for a company. I built a web dashboard for a paragliding office. As of December 2026, staff still use the original dashboard.</p>
+      <p class="lead">I built a web dashboard for a paragliding office so the person at the desk could see who was still out. It was my first AI-assisted project for a company. As of December 2026, staff still use the original dashboard.</p>
       <h2>One view for the office</h2>
-      <p>When a pilot left, the person at the desk needed the booking reference and the next check-in time together. The office view put that information beside each pilot. When a pilot reported a landing, staff could clear the timer and find the flight again in the log.</p>
+      <p>The office view put the booking reference and check-in timer beside each pilot. When a pilot reported a landing, staff could clear the timer. The flight stayed in the log so staff could look it up later.</p>
       <figure class="case-figure">
         <img src="assets/01-office.png" alt="The demo office view, with two pilots out and one in the office." loading="lazy">
         <figcaption>The reconstructed office view at the start of the demo shift.</figcaption>
       </figure>
       <h2>From countdown to flight log</h2>
-      <p>A countdown can tell staff when a check-in is due. It cannot tell them where the pilot is. In the demo, the timer changes to an overdue message at zero and stays there until someone records a landing.</p>
+      <p>In the demo, the timer counts down to the next check-in. At zero, it starts showing how long the check-in is overdue and keeps counting until you record a landing. The timer does not show the pilot’s location.</p>
       <ol>
-        <li>Skip five minutes to make Pilot 01’s check-in overdue.</li>
-        <li>Mark Pilot 01 as landed and open the flight log.</li>
-        <li>Export all flights, or select Pilot 01 and export just that pilot’s records.</li>
+        <li>Choose <strong>+5 minutes</strong> to make Pilot 01’s check-in overdue.</li>
+        <li>Choose <strong>Mark landed</strong> on Pilot 01’s card, then open <strong>Flight log</strong>.</li>
+        <li>Choose <strong>Export all CSV</strong>, or select Pilot 01 and choose <strong>Export selected pilot</strong>.</li>
       </ol>
       <figure class="case-figure">
         <img src="assets/02-overdue.png" alt="The demo office view highlights Pilot 01’s overdue check-in." loading="lazy">
-        <figcaption>After a five-minute jump, the desk shows the missed check-in in words as well as colour.</figcaption>
+        <figcaption>After a five-minute jump, the office view names the overdue pilot in a banner as well as highlighting the card.</figcaption>
       </figure>
       <figure class="case-figure">
         <img src="assets/03-flight-log.png" alt="The flight log groups fictional landings by date and offers CSV export." loading="lazy">
         <figcaption>The new landing appears under its date alongside the sample records.</figcaption>
       </figure>
       <h2>What runs here</h2>
-      <p>The original browser dashboard read flight records from a REST API and refreshed the office view when a WebSocket event arrived. This reconstruction runs in one browser with a demo clock and fictional data. Reset or reload to start the sample shift again.</p>
+      <p>The original browser dashboard read flight records from a REST API and refreshed the office view when a WebSocket event arrived. This demo runs in your browser with its own clock and fictional records. Choose <strong>Reset shift</strong> or reload the page to start again.</p>
       <a href="index.html">Try the flight desk</a>
     </article>
     <footer><span>Fictional records. This demo does not connect to the office system.</span></footer>
