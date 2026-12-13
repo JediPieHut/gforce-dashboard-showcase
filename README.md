@@ -2,9 +2,9 @@
 
 When a pilot leaves the office, the person at the desk needs to know when to expect a check-in. I built a dashboard for a paragliding company that shows who is out and gives staff a place to record landings. This was my first AI-assisted project for a company. As of December 2026, the team still uses the original dashboard.
 
-[Try the flight desk](https://brookewhatnall.github.io/gforce-dashboard-showcase/) · [Read the case study](https://brookewhatnall.github.io/gforce-dashboard-showcase/case-study.html)
+[Try the flight desk](https://jedipiehut.github.io/gforce-dashboard-showcase/) · [Read the case study](https://jedipiehut.github.io/gforce-dashboard-showcase/case-study.html)
 
-[![Two pilots are out and one is in the office. The sample clock starts paused.](assets/01-office.png)](https://brookewhatnall.github.io/gforce-dashboard-showcase/)
+[![Two pilots are out and one is in the office. The sample clock starts paused.](assets/01-office.png)](https://jedipiehut.github.io/gforce-dashboard-showcase/)
 
 ## Try a missed check-in
 
