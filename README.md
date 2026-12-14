@@ -4,7 +4,7 @@ I flew tandem paragliding for G-Force Paragliding in Queenstown. In January 2026
 
 <!-- [TODO: ask Brooke how he worked with Claude Code on this project] -->
 
-[Try the demo](https://jedipiehut.github.io/gforce-dashboard-showcase/) · [Read the case study](https://jedipiehut.github.io/gforce-dashboard-showcase/case-study.html)
+[Try the demo](https://jedipiehut.github.io/gforce-dashboard-showcase/) · [Read the case study](https://jedipiehut.github.io/gforce-dashboard-showcase/case-study.html) · [Email Brooke](mailto:info@brookewhatnall.com) · [Portfolio](https://jedipiehut.com/)
 
 [![The demo office view, with two pilots out and one in the office.](assets/01-office.png)](https://jedipiehut.github.io/gforce-dashboard-showcase/)
 
