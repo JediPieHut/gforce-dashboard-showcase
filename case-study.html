@@ -3,48 +3,48 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A case study about a staff dashboard for a paragliding office.">
+  <meta name="description" content="How my own flight log became the G-Force Operations Dashboard, used daily by a paragliding team of about 25 in Queenstown.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  <title>Flight desk | Case study</title>
+  <title>G-Force Operations Dashboard | Case study</title>
 </head>
 <body>
   <header class="masthead"><div class="shell mast-inner">
-    <div class="wordmark"><img src="assets/mark.svg" alt="" width="32" height="32"><span>Flight desk</span><span class="brand-rule"></span><span class="brand-section">Case study</span></div>
+    <div class="wordmark"><img src="assets/mark.svg" alt="" width="32" height="32"><span>G-Force Operations Dashboard</span><span class="brand-rule"></span><span class="brand-section">Case study</span></div>
     <a href="index.html">Open the demo</a>
   </div></header>
   <main class="shell case-main">
     <article class="case-article">
-      <p class="eyebrow">CASE STUDY / STAFF DASHBOARD</p>
-      <h1>Who is still out?</h1>
-      <p class="lead">I built a web dashboard for a paragliding office so the person at the desk could see who was still out. It was my first AI-assisted project for a company. As of December 2026, staff still use the original dashboard.</p>
-      <h2>One view for the office</h2>
-      <p>The office view put the booking reference and check-in timer beside each pilot. When a pilot reported a landing, staff could clear the timer. The flight stayed in the log so staff could look it up later.</p>
+      <p class="eyebrow">CASE STUDY / G-FORCE PARAGLIDING, QUEENSTOWN</p>
+      <h1>It started as my own flight log</h1>
+      <p class="lead">I flew tandem paragliding for G-Force Paragliding in Queenstown. In January 2026 I started building a web app for my own flights. It was my first real project with Claude Code.</p>
+      <!-- [TODO: ask Brooke how he worked with Claude Code on this project] -->
+      <h2>Excel, then Numbers, then an app</h2>
+      <p>My flights went into an Excel spreadsheet on my phone. I wanted more consistent data, so I made an Apple Numbers form. The next step was a small web app that logged the date, flight time, landing spot and wing maintenance. Other pilots found it quite handy. I used it on my own flights for two to three months.</p>
+      <h2>From my log to the office</h2>
+      <p>The office kept track of pilots with WhatsApp, radios and Excel. WhatsApp was pretty reliable and the radios were okay. It was just a lot of systems to keep checking.</p>
+      <p>So I gave the office its own view of the same flights. Staff can see who is available and allocate passengers at check-in. Pilots see the passenger’s name, weight and booking type on their phone. The office sees each pilot going up the hill, in the air or landed, and who they are flying with. It replaced WhatsApp for tracking pilots.</p>
+      <p>It is a PWA, with an office dashboard and a pilot view in the browser. I had to learn server hosting as I went.</p>
       <figure class="case-figure">
         <img src="assets/01-office.png" alt="The demo office view, with two pilots out and one in the office." loading="lazy">
-        <figcaption>The reconstructed office view at the start of the demo shift.</figcaption>
+        <figcaption>The office view in the demo, at the start of the shift.</figcaption>
       </figure>
-      <h2>From countdown to flight log</h2>
-      <p>In the demo, the timer counts down to the next check-in. At zero, it starts showing how long the check-in is overdue and keeps counting until you record a landing. The timer does not show the pilot’s location.</p>
-      <ol>
-        <li>Choose <strong>+5 minutes</strong> to make Pilot 01’s check-in overdue.</li>
-        <li>Choose <strong>Mark landed</strong> on Pilot 01’s card, then open <strong>Flight log</strong>.</li>
-        <li>Choose <strong>Export all CSV</strong>, or select Pilot 01 and choose <strong>Export selected pilot</strong>.</li>
-      </ol>
+      <h2>Handover</h2>
+      <p>The company launched it, and a team of about 25 uses it every day. A busy day is around 100 flights. At the end of April 2026 I handed it over and showed the team how to use Claude Code. As of December 2026 they still use it and have kept developing it. As far as I know, nothing broke after the handover.</p>
+      <!-- [TODO: owner quote] -->
+      <h2>What I would change</h2>
+      <p>Next time I would build native iOS and Android apps for the pilots and keep the web for the office. GPS flight timing and better push notifications would come next. I would also learn more about data security and storage first.</p>
+      <h2>About this demo</h2>
+      <p>The demo is a simplified office view with the flight log. It does not include the pilot view. Its pilots, bookings and times are made up, and it does not connect to G-Force’s system. Press <strong>+5 minutes</strong> and Maya Vale is overdue to check in. Mark her landed, then open <strong>Flight log</strong> to see the record or export it as CSV. The timer does not show where a pilot is.</p>
       <figure class="case-figure">
-        <img src="assets/02-overdue.png" alt="The demo office view highlights Pilot 01’s overdue check-in." loading="lazy">
-        <figcaption>After a five-minute jump, the office view names the overdue pilot in a banner as well as highlighting the card.</figcaption>
+        <img src="assets/02-overdue.png" alt="The demo office view highlights Maya Vale’s overdue check-in." loading="lazy">
+        <figcaption>Five minutes later, the banner names the overdue pilot.</figcaption>
       </figure>
-      <figure class="case-figure">
-        <img src="assets/03-flight-log.png" alt="The flight log groups fictional landings by date and offers CSV export." loading="lazy">
-        <figcaption>The new landing appears under its date alongside the sample records.</figcaption>
-      </figure>
-      <h2>What runs here</h2>
-      <p>The original browser dashboard read flight records from a REST API and refreshed the office view when a WebSocket event arrived. This demo runs in your browser with its own clock and fictional records. Choose <strong>Reset shift</strong> or reload the page to start again.</p>
-      <a href="index.html">Try the flight desk</a>
+      <p>The version I handed over read flight records from a REST API and refreshed the office view when a WebSocket message arrived. The demo runs in your browser with its own clock. Reload the page to start again.</p>
+      <a href="index.html">Try the dashboard</a>
     </article>
-    <footer><span>Fictional records. This demo does not connect to the office system.</span></footer>
+    <footer><span>Built for G-Force Paragliding in 2026.</span></footer>
   </main>
 </body>
 </html>

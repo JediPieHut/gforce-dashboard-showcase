@@ -1,29 +1,39 @@
-# Flight desk for a paragliding office
+# G-Force Operations Dashboard
 
-When a pilot leaves the office, the person at the desk needs to know when to expect a check-in. I built a dashboard for a paragliding company that shows who is out and gives staff a place to record landings. This was my first AI-assisted project for a company. As of December 2026, the team still uses the original dashboard.
+I flew tandem paragliding for G-Force Paragliding in Queenstown. In January 2026 I started building a web app for my own flights. It was my first real project with Claude Code.
 
-[Try the flight desk](https://jedipiehut.github.io/gforce-dashboard-showcase/) · [Read the case study](https://jedipiehut.github.io/gforce-dashboard-showcase/case-study.html)
+<!-- [TODO: ask Brooke how he worked with Claude Code on this project] -->
 
-[![Two pilots are out and one is in the office. The sample clock starts paused.](assets/01-office.png)](https://jedipiehut.github.io/gforce-dashboard-showcase/)
+[Try the demo](https://jedipiehut.github.io/gforce-dashboard-showcase/) · [Read the case study](https://jedipiehut.github.io/gforce-dashboard-showcase/case-study.html)
 
-## Try a missed check-in
+[![The demo office view, with two pilots out and one in the office.](assets/01-office.png)](https://jedipiehut.github.io/gforce-dashboard-showcase/)
 
-Select **+5 minutes** to make Pilot 01 overdue, then choose **Mark landed** on that pilot’s card. Open **Flight log**, select Pilot 01 and choose **Export selected pilot**. The timer shows when a check-in is due or how long it has been overdue. It does not show the pilot’s location.
+## How it started
 
-The interactive version is a reconstruction with fictional records and a simulated clock. It has no connection to the company’s systems. [See the overdue state](assets/02-overdue.png), [flight log](assets/03-flight-log.png) or [phone layout](assets/04-mobile-office.png).
+My flights went into an Excel spreadsheet on my phone. I wanted more consistent data, so I made an Apple Numbers form. Then I built a small web app that logged the date, flight time, landing spot and wing maintenance. Other pilots found it quite handy. I used it on my own flights for two to three months.
 
-## The delivered dashboard
+The office kept track of pilots with WhatsApp, radios and Excel. WhatsApp was pretty reliable and the radios were okay. It was just a lot of systems to keep checking. So I gave the office its own view of the same flights. Staff can see who is available and allocate passengers at check-in. Pilots see the passenger’s name, weight and booking type on their phone. The office sees each pilot going up the hill, in the air or landed, and who they are flying with.
 
-The original interface was built with HTML, CSS and JavaScript. It read records from a REST API and refreshed the office view when a WebSocket event arrived. These screenshots show the original interface running locally with fictional records.
+## Where it is now
 
-[Original office view](assets/office.png) · [Original flight log](assets/flights.png)
+The company launched it, and a team of about 25 uses it every day. A busy day is around 100 flights. I handed it over at the end of April 2026 and showed the team how to use Claude Code. As of December 2026 they still use it and have kept developing it.
 
-## Run the reconstruction
+<!-- [TODO: owner quote] -->
 
-Open `index.html` in a browser. No installation or build is needed. To serve it locally, run the command below from this folder and open <http://127.0.0.1:8765>:
+## What I would change
+
+Next time I would build native iOS and Android apps for the pilots and keep the web for the office. GPS flight timing and better push notifications would come next. I would also learn more about data security and storage first.
+
+## The demo
+
+This repository has a simplified browser version of the office view and flight log. It does not include the pilot view or connect to G-Force’s system. The demo and the screenshots below use made-up pilots and bookings. Press **+5 minutes** and Maya Vale is overdue to check in. Mark her landed, then open **Flight log**. The timer does not show where a pilot is. [Overdue state](assets/02-overdue.png) · [Flight log](assets/03-flight-log.png) · [Phone layout](assets/04-mobile-office.png)
+
+The version I handed over was a PWA built with HTML, CSS and JavaScript. It read flight records from a REST API and refreshed the office view when a WebSocket message arrived. [Original office view](assets/office.png) · [Original flight log](assets/flights.png)
+
+## Run it locally
+
+Open `index.html` in a browser. No installation or build is needed. To serve it, run this from the repository folder and open <http://127.0.0.1:8765>:
 
 ```sh
 python3 -m http.server 8765 --bind 127.0.0.1
 ```
-
-Choose **Reset shift** or reload the page to return to the sample records.

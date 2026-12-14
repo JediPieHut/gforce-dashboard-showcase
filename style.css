@@ -20,7 +20,7 @@ body { margin:0; background:var(--base); color:var(--ink); font:1rem/1.5 'Segoe 
 .eyebrow { color:var(--muted); margin:0; }
 .intro .eyebrow { color:var(--accent); }
 h1,h2,h3,p { margin:0; }
-h1 { font-size:clamp(2.6rem,6vw,4.35rem); line-height:1; letter-spacing:-.06em; margin:9px 0 12px; }
+h1 { font-size:clamp(2.2rem,4.6vw,3.1rem); line-height:1.05; letter-spacing:-.05em; margin:9px 0 12px; text-wrap:balance; }
 h2 { font-size:1.55rem; line-height:1.15; letter-spacing:-.035em; }
 h3 { font-size:1.025rem; line-height:1.25; }
 .lead { color:var(--muted); max-width:32rem; }
@@ -88,6 +88,7 @@ a { color:var(--accent); text-underline-offset:3px; }
   .shell { width:calc(100% - 32px); }
   .brand-section,.brand-rule { display:none; }
   .mast-inner { min-height:58px; }
+  .wordmark { gap:10px; font-size:.82rem; letter-spacing:.02em; line-height:1.25; }
   .intro { grid-template-columns:1fr; gap:16px; padding-top:24px; }
   .clock-panel { display:grid; grid-template-columns:1fr auto; column-gap:8px; align-items:center; }
   .clock-panel .eyebrow { justify-content:start; }
